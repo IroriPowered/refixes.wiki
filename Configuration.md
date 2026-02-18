@@ -40,7 +40,7 @@ Features that listen to specific game events to trigger fixes and optimizations.
 - `DefaultWorldWatcher` (default = `true`): Attempts to restart the default world when it crashes.
 - `InstancePositionTracker` (default = `true`): Fixes a bug where players can be placed at a wrong location when exiting instance worlds. (Forgotten Temple, Ancient Portals, etc.)
 
-# Systems
+# System Config
 Section: `Systems`
 
 Features that register themselves as systems to apply fixes and optimizations.
