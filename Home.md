@@ -14,8 +14,8 @@ Both files are in `mods/IroriPowered_Refixes/`.
 
 | File | Purpose |
 | --- | --- |
-| `config.json` | [Runtime settings](Configuration) |
-| `Refixes.json` | [Mixin patches](Mixins) |
+| `config.json` | [Runtime settings](Runtime settings) |
+| `Refixes.json` | [Mixin patches](Mixin patches) |
 
 You only need to set values you want to change — everything else uses defaults. Restart the server after editing the files.
 
