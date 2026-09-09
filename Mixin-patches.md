@@ -1,4 +1,4 @@
-Early patch toggles live in `mods/IroriPowered_Refixes/Refixes.json`, separate from runtime `config.json`. Missing or invalid booleans use the defaults below. See [Configuration](Configuration) for runtime settings and [Home](Home) for installation.
+Early patch toggles live in `mods/IroriPowered_Refixes/Refixes.json`, separate from runtime `config.json`. Missing or invalid booleans use the defaults below. See [Runtime settings](Runtime-settings) for runtime settings and [Home](Home) for installation.
 
 # Mixins
 Section: `Mixins`
