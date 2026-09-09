@@ -1,4 +1,4 @@
-Runtime settings in `mods/IroriPowered_Refixes/config.json`, created by the server. Patch switches are documented in [Mixins](Mixins).
+Runtime settings in `mods/IroriPowered_Refixes/config.json`, created by the server. Patch switches are documented in [Mixins](Mixin-patches).
 
 # Blackbox Integration
 
