@@ -8,7 +8,7 @@ Server fixes and optional optimizations for Hytale.
 2. Put `refixes-X.X.X.jar` in `earlyplugins`.
 3. Remove older Refixes JARs from `earlyplugins` and `mods`. One JAR contains the runtime plugin and early patches.
 
-Upgrading from Refixes 0.6.0 or 0.5.x? Read [Upgrading](Upgrading.md) first.
+Upgrading from Refixes 0.6.0 or 0.5.x? Read [Upgrading](Upgrading) first.
 
 ## Compatibility
 
@@ -23,7 +23,7 @@ When Refixes does not accept the server version, or cannot identify it, it disab
 
 A newer Hytale version can change code that a patch targets. Startup then stops with a patch error, or the patch no longer has its intended effect. Update Refixes when a build for that version is available.
 
-Features that require Refixes patches are unavailable when those patches are disabled. Update Refixes for the server version rather than bypassing the check. The [patch reference](Patches.md#server-version-override) documents the override for testing unsupported versions.
+Features that require Refixes patches are unavailable when those patches are disabled. Update Refixes for the server version rather than bypassing the check. The [patch reference](Patches#server-version-override) documents the override for testing unsupported versions.
 
 ## Settings
 
@@ -31,9 +31,9 @@ Both files are in `mods/IroriPowered_Refixes/`:
 
 | File | Reference |
 | --- | --- |
-| `config.json` | [Configuration](Configuration.md): runtime services and patch tuning values |
-| `Refixes.json` | [Patches](Patches.md): which early patches are enabled |
+| `config.json` | [Configuration](Configuration): runtime services and patch tuning values |
+| `Refixes.json` | [Patches](Patches): which early patches are enabled |
 
-Restart after editing either file. The references list defaults, dependencies and risks. Settings from Refixes 0.5.x are moved automatically on a supported server version. Back up both files before upgrading. [Startup checks](Patches.md#startup-checks) lists the errors that stop startup.
+Restart after editing either file. The references list defaults, dependencies and risks. Settings from Refixes 0.5.x are moved automatically on a supported server version. Back up both files before upgrading. [Startup checks](Patches#startup-checks) lists the errors that stop startup.
 
 [Downloads](https://www.curseforge.com/hytale/mods/refixes) · [Support Discord](https://discord.gg/y5kTgtQtgX)
