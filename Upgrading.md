@@ -8,7 +8,7 @@ Refixes 0.6.0 is the release for Hytale 0.7.7. Refixes 0.7.0-pre.5 supports Hyta
 
 1. Update the server to Hytale 0.8.0-pre.5 or a later 0.8 version. On Hytale 0.7.7, Refixes 0.7.0-pre.5 disables its early patches.
 2. Back up `mods/IroriPowered_Refixes/`.
-3. Replace the Refixes 0.6.0 JAR in `earlyplugins` with `refixes-0.7.0-pre.5.jar`. Use [Hyinit](https://github.com/IroriPowered/hyinit/releases/tag/0.3.0) 0.3.0 or newer. See [Installation](Home#installation).
+3. Replace the Refixes 0.6.0 JAR in `earlyplugins` with `refixes-0.7.0-pre.5.jar`. The Hyinit requirement is unchanged. See [Installation](Home#installation).
 4. After the first start, check the lines that start with `[Refixes] Refixes.json:`. Each removed switch is logged as `Removed retired setting` with the reason `fixed in Hytale 0.8.0-pre.5`. Later starts log nothing because the keys are gone.
 
 `config.json` keeps all of its keys and defaults. No setting there moves or is removed.
